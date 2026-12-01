@@ -6,8 +6,8 @@
   <title>Arthix — AI Business & Finance Intelligence</title>
   <meta name="description" content="Arthix turns your business and financial data into clear, AI-powered decisions. Real-time insights, smart forecasts and automated reports for growing businesses." />
   <meta name="theme-color" content="#FAF6F0" />
-  <meta property="og:title" content="Arthix — Turn your numbers into next moves" />
-  <meta property="og:description" content="AI-powered business & finance intelligence for growing businesses." />
+  <meta property="og:title" content="Arthix — AI Business & Finance Intelligence" />
+  <meta property="og:description" content="Arthix turns your business and financial data into clear, AI-powered decisions. Real-time insights, smart forecasts and automated reports for growing businesses." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,8 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
-  <!-- Background ambience -->
+<body class="page-index">
   <div class="bg-orbs" aria-hidden="true">
     <span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span>
   </div>
@@ -25,19 +24,19 @@
   <!-- ============ NAVBAR ============ -->
   <header class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#home" class="brand" aria-label="Arthix home">
+      <a href="index.html" class="brand" aria-label="Arthix home">
         <img src="assets/logo.svg" alt="" width="34" height="34" />
         <span>Arthix</span>
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#how">How it works</a>
-        <a href="#product">Product</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn btn-primary btn-sm nav-cta-mobile">Get Early Access</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="demo.html">Live demo</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta-mobile">Get Early Access</a>
       </nav>
-      <a href="#contact" class="btn btn-primary btn-sm nav-cta">Get Early Access</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Get Early Access</a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -46,15 +45,15 @@
 
   <main>
     <!-- ============ HERO ============ -->
-    <section class="hero" id="home">
+    <section class="hero" id="top">
       <div class="container hero-inner">
         <div class="hero-copy">
           <span class="pill reveal"><span class="dot"></span> Now onboarding early partners · 2026</span>
           <h1 class="reveal">Turn your numbers into <span class="grad-text">next moves.</span></h1>
           <p class="lead reveal">Arthix is the AI co-pilot for your business finances. Connect your data once — get real-time insights, smart forecasts and decisions you can act on today.</p>
           <div class="hero-ctas reveal">
-            <a href="#contact" class="btn btn-primary btn-lg">Start free <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a href="#product" class="btn btn-ghost btn-lg"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> See it in action</a>
+            <a href="demo.html#connect" class="btn btn-primary btn-lg">Try the live demo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="contact.html" class="btn btn-ghost btn-lg"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Get early access</a>
           </div>
           <ul class="hero-points reveal">
             <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> No credit card</li>
@@ -136,184 +135,71 @@
       </div>
     </section>
 
-    <!-- ============ FEATURES ============ -->
-    <section class="section" id="features">
+    <!-- ============ EXPLORE ============ -->
+    <section class="section" id="explore">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Features</span>
-          <h2>Everything your business needs to <span class="grad-text">think ahead</span></h2>
-          <p>One intelligent platform that reads your numbers, spots what matters, and tells you exactly what to do next.</p>
+          <span class="eyebrow">Explore Arthix</span>
+          <h2>Everything in one place, <span class="grad-text">one click away</span></h2>
+          <p>Pick where you want to start.</p>
         </div>
-
-        <div class="features-grid">
-          <article class="feature card reveal">
-            <div class="f-icon" style="--c1:#6B4226;--c2:#A87B51"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
-            <h3>Real-time Dashboards</h3>
-            <p>Revenue, expenses, cash flow and margins — live, in one beautiful view. No spreadsheets needed.</p>
-          </article>
-          <article class="feature card reveal">
-            <div class="f-icon" style="--c1:#8B5E3C;--c2:#C9935F"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/><path d="M9 21h6"/></svg></div>
-            <h3>AI Insights</h3>
-            <p>Arthix explains <em>why</em> numbers moved and suggests your next best move in plain language.</p>
-          </article>
-          <article class="feature card reveal">
-            <div class="f-icon" style="--c1:#C9935F;--c2:#7D8F5A"><svg viewBox="0 0 24 24"><path d="M2 12h4l3-8 6 16 3-8h4"/></svg></div>
-            <h3>Smart Forecasting</h3>
-            <p>Predict revenue, runway and cash needs up to 12 months ahead with scenario planning.</p>
-          </article>
-          <article class="feature card reveal">
-            <div class="f-icon" style="--c1:#B5651D;--c2:#6B4226"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></div>
-            <h3>Automated Reports</h3>
-            <p>Investor-ready P&amp;L, GST summaries and weekly reports — generated and delivered automatically.</p>
-          </article>
-          <article class="feature card reveal">
-            <div class="f-icon" style="--c1:#D4A373;--c2:#A0522D"><svg viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></div>
-            <h3>Smart Alerts</h3>
-            <p>Get notified on WhatsApp or email the moment cash runs low, costs spike or a payment is late.</p>
-          </article>
-          <article class="feature card reveal">
-            <div class="f-icon" style="--c1:#7D8F5A;--c2:#8B5E3C"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-            <h3>Bank-grade Security</h3>
-            <p>End-to-end encryption, read-only access and role-based permissions. Your data stays yours.</p>
-          </article>
+        <div class="explore">
+          <a href="features.html" class="explore-card card reveal">
+            <span class="ex-ico">✨</span>
+            <h3>Features</h3>
+            <p>Dashboards, AI insights, forecasts, alerts and automated reports.</p>
+            <span class="ex-link">Explore features <i>→</i></span>
+          </a>
+          <a href="how-it-works.html" class="explore-card card reveal">
+            <span class="ex-ico">🧭</span>
+            <h3>How it works</h3>
+            <p>From connecting your data to daily decisions — in 3 simple steps.</p>
+            <span class="ex-link">See the process <i>→</i></span>
+          </a>
+          <a href="demo.html" class="explore-card card featured reveal">
+            <span class="ex-badge">Interactive</span>
+            <span class="ex-ico">🎮</span>
+            <h3>Live demo</h3>
+            <p>Connect a sample business, upload your CSV and chat with Arthix AI.</p>
+            <span class="ex-link">Try it now <i>→</i></span>
+          </a>
+          <a href="pricing.html" class="explore-card card reveal">
+            <span class="ex-ico">💎</span>
+            <h3>Pricing</h3>
+            <p>Free to start. Simple plans that grow with your business.</p>
+            <span class="ex-link">View plans <i>→</i></span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ============ HOW IT WORKS ============ -->
-    <section class="section" id="how">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">How it works</span>
-          <h2>From raw data to clear decisions in <span class="grad-text">3 simple steps</span></h2>
+    <!-- ============ CONNECT TEASER ============ -->
+    <section class="section connect-teaser">
+      <div class="container ct-inner">
+        <div class="ct-copy reveal">
+          <span class="eyebrow">Connect in minutes</span>
+          <h2>Plug in the tools you <span class="grad-text">already use</span></h2>
+          <p>Arthix connects with read-only access to your accounting software, payment gateway, store and bank — or just upload a spreadsheet.</p>
+          <ul class="ct-list">
+            <li><b>1</b> Tell us about your business</li>
+            <li><b>2</b> Connect apps or upload a CSV</li>
+            <li><b>3</b> Get your AI dashboard instantly</li>
+          </ul>
+          <a href="demo.html#connect" class="btn btn-primary btn-lg">Try connecting a business <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <div class="steps">
-          <div class="step card reveal">
-            <span class="step-num">01</span>
-            <div class="step-visual">
-              <div class="conn-grid">
-                <span>Tally</span><span>Zoho</span><span>Bank</span><span>Razorpay</span><span>Shopify</span><span>Excel</span>
-              </div>
-            </div>
-            <h3>Connect your data</h3>
-            <p>Link accounting tools, bank accounts, payment gateways or just upload a sheet. Takes minutes.</p>
-          </div>
-          <div class="step card reveal">
-            <span class="step-num">02</span>
-            <div class="step-visual">
-              <div class="ai-brain">
-                <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
-                <b>AI</b>
-              </div>
-            </div>
-            <h3>Arthix analyses</h3>
-            <p>Our AI cleans, categorises and studies every transaction to find patterns, risks and opportunities.</p>
-          </div>
-          <div class="step card reveal">
-            <span class="step-num">03</span>
-            <div class="step-visual">
-              <div class="insight-stack">
-                <div><i class="g"></i> Cut unused SaaS: save ₹18K/mo</div>
-                <div><i class="b"></i> Runway: 14 months</div>
-                <div><i class="p"></i> Best month to hire: March</div>
-              </div>
-            </div>
-            <h3>Act with confidence</h3>
-            <p>Get clear recommendations, forecasts and alerts — and grow faster with fewer surprises.</p>
-          </div>
+        <div class="hub reveal" aria-hidden="true">
+          <svg class="hub-lines" viewBox="0 0 400 400">
+            <line x1="200" y1="200" x2="200" y2="40"/><line x1="200" y1="200" x2="339" y2="120"/><line x1="200" y1="200" x2="339" y2="280"/>
+            <line x1="200" y1="200" x2="200" y2="360"/><line x1="200" y1="200" x2="61" y2="280"/><line x1="200" y1="200" x2="61" y2="120"/>
+          </svg>
+          <div class="hub-core"><img src="assets/logo.svg" alt="" /></div>
+          <span class="hub-node n1"><b>T</b>Tally</span>
+          <span class="hub-node n2"><b>R</b>Razorpay</span>
+          <span class="hub-node n3"><b>S</b>Shopify</span>
+          <span class="hub-node n4"><b>🏦</b>Bank</span>
+          <span class="hub-node n5"><b>Z</b>Zoho</span>
+          <span class="hub-node n6"><b>📄</b>Excel / CSV</span>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ PRODUCT SHOWCASE ============ -->
-    <section class="section" id="product">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Live product demo</span>
-          <h2>Ask your business <span class="grad-text">anything.</span></h2>
-          <p>Talk to your finances like you talk to a CFO — in English or Hinglish. Try it below 👇</p>
-        </div>
-
-        <div class="demo reveal">
-          <!-- Left: mode selector -->
-          <div class="demo-rail" role="tablist" aria-label="Demo modes">
-            <button class="rail-item active" role="tab" aria-selected="true" data-tab="0">
-              <span class="rail-ico">💬</span>
-              <span class="rail-text"><b>Ask Arthix</b><small>Get instant answers about profit, cash and clients.</small></span>
-            </button>
-            <button class="rail-item" role="tab" aria-selected="false" data-tab="1">
-              <span class="rail-ico">📈</span>
-              <span class="rail-text"><b>Forecasts</b><small>See where revenue is heading — in every scenario.</small></span>
-            </button>
-            <button class="rail-item" role="tab" aria-selected="false" data-tab="2">
-              <span class="rail-ico">🧾</span>
-              <span class="rail-text"><b>Reports</b><small>P&amp;L, GST and investor updates, auto-generated.</small></span>
-            </button>
-          </div>
-
-          <!-- Right: app window -->
-          <div class="app-window">
-            <div class="aw-top">
-              <span class="aw-dots"><i></i><i></i><i></i></span>
-              <span class="aw-title" id="awTitle">Ask Arthix</span>
-              <span class="aw-live"><span class="dot"></span> Live demo</span>
-            </div>
-
-            <!-- Panel: Chat -->
-            <div class="panel active" data-panel="0">
-              <div class="chat-log" id="chatLog" aria-live="polite"></div>
-              <div class="chat-suggest" id="chatSuggest">
-                <button data-q="profit">📉 Is mahine profit kam kyun hua?</button>
-                <button data-q="runway">⏳ Mera cash kitne mahine chalega?</button>
-                <button data-q="products">🏆 Top selling products kaunse hain?</button>
-                <button data-q="pending">💸 Kiska payment pending hai?</button>
-              </div>
-              <form class="chat-input" id="chatForm" autocomplete="off">
-                <input id="chatText" type="text" placeholder="Ask about revenue, costs, cash…" aria-label="Ask Arthix a question" maxlength="140" />
-                <button type="submit" aria-label="Send">
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </button>
-              </form>
-            </div>
-
-            <!-- Panel: Forecast -->
-            <div class="panel" data-panel="1">
-              <div class="forecast-panel">
-                <div class="fp-head">
-                  <div><small>Projected revenue · FY 27</small><b id="fpTotal">₹6.4 Cr</b><em class="fp-delta" id="fpDelta">▲ 22% vs last year</em></div>
-                  <div class="scenarios" role="group" aria-label="Scenario">
-                    <button class="active" data-sc="base">Base</button><button data-sc="best">Best</button><button data-sc="worst">Worst</button>
-                  </div>
-                </div>
-                <div class="fp-bars" id="fpBars"></div>
-                <div class="fp-foot">
-                  <p class="fp-note"><i></i> Actual <i class="f"></i> AI forecast</p>
-                  <p class="fp-insight" id="fpInsight">💡 Festive season (Oct–Dec) drives 38% of yearly sales — stock up by September.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel: Reports -->
-            <div class="panel" data-panel="2">
-              <div class="reports-wrap">
-                <div class="reports" id="reportList">
-                  <button class="report active" data-r="pl"><span class="r-ico">📊</span><span class="r-txt"><b>Monthly P&amp;L</b><small>1st of every month</small></span><span class="tag ok">Ready</span></button>
-                  <button class="report" data-r="gst"><span class="r-ico">🧾</span><span class="r-txt"><b>GST Summary</b><small>GSTR-1 &amp; 3B view</small></span><span class="tag ok">Ready</span></button>
-                  <button class="report" data-r="inv"><span class="r-ico">🚀</span><span class="r-txt"><b>Investor Update</b><small>KPIs, burn &amp; runway</small></span><span class="tag">Drafting</span></button>
-                  <button class="report" data-r="cash"><span class="r-ico">💸</span><span class="r-txt"><b>Cash Flow</b><small>Weekly on WhatsApp</small></span><span class="tag ok">Ready</span></button>
-                </div>
-                <div class="report-preview" id="reportPreview"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <ul class="demo-trust reveal">
-          <li><span>⚡</span> Answers in seconds</li>
-          <li><span>🗣️</span> English &amp; Hinglish</li>
-          <li><span>🔒</span> Read-only, encrypted access</li>
-        </ul>
-        <p class="demo-disclaimer">Demo uses sample data.</p>
       </div>
     </section>
 
@@ -356,129 +242,29 @@
       </div>
     </section>
 
-    <!-- ============ PRICING ============ -->
-    <section class="section" id="pricing">
+    <!-- ============ CTA BAND ============ -->
+    <section class="section cta-band-wrap">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Pricing</span>
-          <h2>Simple pricing that <span class="grad-text">grows with you</span></h2>
-          <div class="billing reveal">
-            <span class="b-label active" id="lblM">Monthly</span>
-            <button class="switch" id="billingSwitch" aria-label="Toggle yearly billing"><span></span></button>
-            <span class="b-label" id="lblY">Yearly <em>Save 20%</em></span>
+        <div class="cta-band reveal">
+          <div>
+            <h2>Ready to see your numbers <span class="grad-text">clearly?</span></h2>
+            <p>Connect your business in minutes — or try it right now with sample data.</p>
           </div>
-        </div>
-        <div class="pricing">
-          <div class="plan card reveal">
-            <h3>Starter</h3>
-            <p class="plan-desc">For solo founders getting started.</p>
-            <div class="price"><span class="cur">₹</span><span class="amt" data-m="0" data-y="0">0</span><small>/month</small></div>
-            <a href="#contact" class="btn btn-ghost w-full">Start free</a>
-            <ul>
-              <li>1 business</li><li>2 data connections</li><li>Basic dashboard</li><li>Monthly AI summary</li>
-            </ul>
-          </div>
-          <div class="plan card featured reveal">
-            <span class="badge">Most popular</span>
-            <h3>Growth</h3>
-            <p class="plan-desc">For growing teams that want an AI CFO.</p>
-            <div class="price"><span class="cur">₹</span><span class="amt" data-m="999" data-y="799">999</span><small>/month</small></div>
-            <a href="#contact" class="btn btn-primary w-full">Get early access</a>
-            <ul>
-              <li>Unlimited connections</li><li>Ask Arthix AI chat</li><li>12-month forecasting</li><li>WhatsApp alerts</li><li>Automated reports</li>
-            </ul>
-          </div>
-          <div class="plan card reveal">
-            <h3>Enterprise</h3>
-            <p class="plan-desc">For larger businesses with custom needs.</p>
-            <div class="price custom">Custom</div>
-            <a href="#contact" class="btn btn-ghost w-full">Talk to us</a>
-            <ul>
-              <li>Multiple entities</li><li>Custom integrations</li><li>Dedicated manager</li><li>On-premise option</li>
-            </ul>
+          <div class="cta-band-actions">
+            <a href="demo.html#connect" class="btn btn-light btn-lg">Try the live demo</a>
+            <a href="contact.html" class="btn btn-outline-light btn-lg">Get early access</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ FAQ ============ -->
-    <section class="section" id="faq">
-      <div class="container narrow">
-        <div class="section-head reveal">
-          <span class="eyebrow">FAQ</span>
-          <h2>Questions? We've got answers.</h2>
-        </div>
-        <div class="faq">
-          <details class="card reveal" open>
-            <summary>What exactly does Arthix do?</summary>
-            <p>Arthix connects to your business and financial data, then uses AI to show you what's happening, why it's happening, and what you should do next — through dashboards, forecasts, alerts and a chat assistant.</p>
-          </details>
-          <details class="card reveal">
-            <summary>Do I need to know accounting?</summary>
-            <p>Not at all. Arthix is designed for founders and business owners. Everything is explained in simple language — you can even ask questions in Hinglish.</p>
-          </details>
-          <details class="card reveal">
-            <summary>Is my data safe?</summary>
-            <p>Yes. We use encrypted connections, read-only access to your accounts, and never sell your data. You can delete your data any time.</p>
-          </details>
-          <details class="card reveal">
-            <summary>Which tools can I connect?</summary>
-            <p>We're starting with popular tools like Tally, Zoho Books, Razorpay, Shopify, bank statements and Excel/Google Sheets — with more coming soon.</p>
-          </details>
-          <details class="card reveal">
-            <summary>Is there really a free plan?</summary>
-            <p>Yes! The Starter plan is free forever. Early-access partners also get special lifetime pricing on paid plans.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CTA / CONTACT ============ -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="cta card reveal">
-          <div class="cta-copy">
-            <span class="eyebrow">Early access</span>
-            <h2>Be among the first to grow with <span class="grad-text">Arthix</span></h2>
-            <p>Join the waitlist and get free onboarding, lifetime early-bird pricing and a direct line to the founding team.</p>
-            <ul class="cta-perks">
-              <li>🎁 Lifetime early-bird discount</li>
-              <li>🤝 1-on-1 onboarding call</li>
-              <li>🗳️ Shape the product roadmap</li>
-            </ul>
-          </div>
-          <form class="form" id="waitlistForm" novalidate>
-            <div class="field">
-              <label for="name">Full name</label>
-              <input id="name" name="name" type="text" placeholder="Your name" required />
-            </div>
-            <div class="field">
-              <label for="email">Work email</label>
-              <input id="email" name="email" type="email" placeholder="you@company.com" required />
-            </div>
-            <div class="field">
-              <label for="company">Business type</label>
-              <select id="company" name="business">
-                <option>Startup</option><option>D2C / E-commerce</option><option>Retail / SME</option><option>Agency / Services</option><option>Other</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="msg">Message (optional)</label>
-              <textarea id="msg" name="message" rows="3" placeholder="Tell us about your business"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-lg w-full">Join the waitlist</button>
-            <p class="form-status" id="formStatus" role="status"></p>
-          </form>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container footer-inner">
       <div class="f-brand">
-        <a href="#home" class="brand"><img src="assets/logo.svg" alt="" width="30" height="30" /><span>Arthix</span></a>
+        <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="30" height="30" /><span>Arthix</span></a>
         <p>AI-powered business &amp; finance intelligence for the next generation of Indian businesses.</p>
         <div class="socials">
           <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
@@ -488,11 +274,11 @@
       </div>
       <div class="f-col">
         <h4>Product</h4>
-        <a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#product">Demo</a><a href="#faq">FAQ</a>
+        <a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="demo.html">Live demo</a><a href="faq.html">FAQ</a>
       </div>
       <div class="f-col">
         <h4>Company</h4>
-        <a href="#">About</a><a href="#">Careers</a><a href="#contact">Contact</a><a href="#">Blog</a>
+        <a href="#">About</a><a href="#">Careers</a><a href="contact.html">Contact</a><a href="#">Blog</a>
       </div>
       <div class="f-col">
         <h4>Legal</h4>
@@ -505,7 +291,7 @@
     </div>
   </footer>
 
-  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top">↑</a>
   <script src="js/main.js"></script>
 </body>
 </html>

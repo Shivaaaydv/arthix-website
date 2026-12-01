@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — Arthix</title>
+  <meta name="description" content="Simple pricing that grows with your business. Start free with Arthix." />
+  <meta name="theme-color" content="#FAF6F0" />
+  <meta property="og:title" content="Pricing — Arthix" />
+  <meta property="og:description" content="Simple pricing that grows with your business. Start free with Arthix." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-pricing">
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Arthix home">
+        <img src="assets/logo.svg" alt="" width="34" height="34" />
+        <span>Arthix</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="demo.html">Live demo</a>
+        <a href="pricing.html" class="current" aria-current="page">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta-mobile">Get Early Access</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Get Early Access</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero" id="top">
+      <div class="container">
+        <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Pricing</span></nav>
+        <span class="eyebrow reveal">Pricing</span>
+        <h1 class="reveal">Simple pricing that <span class="grad-text">grows with you</span></h1>
+        <p class="lead reveal">Start free. Upgrade only when Arthix is clearly saving you time and money.</p>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section tight-top" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="billing reveal">
+            <span class="b-label active" id="lblM">Monthly</span>
+            <button class="switch" id="billingSwitch" aria-label="Toggle yearly billing"><span></span></button>
+            <span class="b-label" id="lblY">Yearly <em>Save 20%</em></span>
+          </div>
+        </div>
+        <div class="pricing">
+          <div class="plan card reveal">
+            <h3>Starter</h3>
+            <p class="plan-desc">For solo founders getting started.</p>
+            <div class="price"><span class="cur">₹</span><span class="amt" data-m="0" data-y="0">0</span><small>/month</small></div>
+            <a href="contact.html" class="btn btn-ghost w-full">Start free</a>
+            <ul>
+              <li>1 business</li><li>2 data connections</li><li>Basic dashboard</li><li>Monthly AI summary</li>
+            </ul>
+          </div>
+          <div class="plan card featured reveal">
+            <span class="badge">Most popular</span>
+            <h3>Growth</h3>
+            <p class="plan-desc">For growing teams that want an AI CFO.</p>
+            <div class="price"><span class="cur">₹</span><span class="amt" data-m="999" data-y="799">999</span><small>/month</small></div>
+            <a href="contact.html" class="btn btn-primary w-full">Get early access</a>
+            <ul>
+              <li>Unlimited connections</li><li>Ask Arthix AI chat</li><li>12-month forecasting</li><li>WhatsApp alerts</li><li>Automated reports</li>
+            </ul>
+          </div>
+          <div class="plan card reveal">
+            <h3>Enterprise</h3>
+            <p class="plan-desc">For larger businesses with custom needs.</p>
+            <div class="price custom">Custom</div>
+            <a href="contact.html" class="btn btn-ghost w-full">Talk to us</a>
+            <ul>
+              <li>Multiple entities</li><li>Custom integrations</li><li>Dedicated manager</li><li>On-premise option</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPARE ============ -->
+    <section class="section">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Compare plans</span>
+          <h2>What's included</h2>
+        </div>
+        <div class="compare-wrap card reveal">
+          <table class="compare">
+            <thead><tr><th>Feature</th><th>Starter</th><th class="hl">Growth</th><th>Enterprise</th></tr></thead>
+            <tbody>
+              <tr><td>Businesses</td><td>1</td><td class="hl">3</td><td>Unlimited</td></tr>
+              <tr><td>Data connections</td><td>2</td><td class="hl">Unlimited</td><td>Unlimited</td></tr>
+              <tr><td>Real-time dashboard</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+              <tr><td>Ask Arthix AI chat</td><td>10 / month</td><td class="hl">Unlimited</td><td>Unlimited</td></tr>
+              <tr><td>Forecasting</td><td>3 months</td><td class="hl">12 months</td><td>Custom</td></tr>
+              <tr><td>WhatsApp alerts</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+              <tr><td>Automated reports</td><td>Monthly</td><td class="hl">Weekly + monthly</td><td>Custom</td></tr>
+              <tr><td>Team members</td><td>1</td><td class="hl">5</td><td>Unlimited</td></tr>
+              <tr><td>Support</td><td>Email</td><td class="hl">Priority chat</td><td>Dedicated manager</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine reveal">All prices in INR, exclusive of GST. Early-access partners get lifetime discounted pricing. Have questions? <a href="faq.html">Read the FAQ →</a></p>
+      </div>
+    </section>
+
+    <!-- ============ NEXT PAGE ============ -->
+    <section class="next-band">
+      <div class="container">
+        <a class="next-card card reveal" href="faq.html">
+          <span><small>Next up</small><b>FAQ</b><em>Answers to common questions</em></span>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="f-brand">
+        <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="30" height="30" /><span>Arthix</span></a>
+        <p>AI-powered business &amp; finance intelligence for the next generation of Indian businesses.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+          <a href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.6l-5.2-6.8L5.3 22H2.2l7.8-8.9L2 2h6.8l4.7 6.2zm-1.2 18h1.8L7.4 3.9H5.5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.6 2.2 2.2 4.6 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.3 2.5 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.3-.1 5.7-2.5 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.3-2.5-5.7-5.8-5.8C15 2 14.7 2 12 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Product</h4>
+        <a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="demo.html">Live demo</a><a href="faq.html">FAQ</a>
+      </div>
+      <div class="f-col">
+        <h4>Company</h4>
+        <a href="#">About</a><a href="#">Careers</a><a href="contact.html">Contact</a><a href="#">Blog</a>
+      </div>
+      <div class="f-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Security</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Arthix. All rights reserved.</span>
+      <span>Made with ❤️ in India</span>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -4,11 +4,27 @@ AI-powered business & finance intelligence. A fast, responsive, single-page star
 
 ## Structure
 ```
-index.html        → All page content (text, sections)
-css/style.css     → Design (colors in :root at the top)
-js/main.js        → Animations, menu, tabs, pricing toggle, waitlist form
-assets/logo.svg   → Logo & favicon
+index.html          → Home (hero, explore cards, connect teaser, use cases)
+features.html       → Features, deep-dives (dashboards, AI insights, WhatsApp alerts), integrations
+how-it-works.html   → 3 steps, behind-the-scenes timeline, security
+demo.html           → Interactive demo: "Connect your business" (3 steps) + Ask Arthix chat
+pricing.html        → Plans + comparison table
+faq.html            → FAQ
+contact.html        → Waitlist form
+css/style.css       → All design (colors in :root at the top)
+js/main.js          → Shared: menu, animations, pricing toggle, waitlist form
+js/connect.js       → Connect-your-business demo (app connect simulation, CSV upload, dashboard)
+js/demo.js          → Ask Arthix chat, forecast & reports demo
+assets/logo.svg     → Logo & favicon
+assets/sample-transactions.csv → Sample file customers can download and upload in the demo
 ```
+
+> The navbar and footer are repeated in every page — if you change a menu link, update it in all 7 HTML files.
+
+### About the demo
+- Everything runs in the visitor's browser. Uploaded CSVs are never sent anywhere.
+- "Connect apps" is simulated with realistic sample data based on business type & revenue.
+- CSV columns understood: `date`, `description`, `category`, `amount` (negative = expense), or bank-style `debit` / `credit`.
 
 ## Run locally
 Just open `index.html` in a browser. Or, with Python installed:
